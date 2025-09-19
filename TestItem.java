@@ -1,0 +1,14 @@
+public class TestItem {
+
+    public static void main(String[] args) {
+
+        Item item = new Item();
+
+        item.setPrice(30.5f);
+
+        System.out.println("Price: " + item.getPrice());
+
+    }
+
+}
+ 
